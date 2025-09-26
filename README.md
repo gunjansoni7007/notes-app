@@ -25,3 +25,9 @@ The project is part of the **Java Developer Internship – Task 4**.
 ---
 
 ## 📂 Project Structure
+notes-app/
+│── README.md                  # Project documentation
+│── NotesApp.java              # Main Java file (source code)
+│── notes.txt                  # File where notes are stored
+
+
